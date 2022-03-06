@@ -14,7 +14,7 @@ Notre client est un étudiant de Bac 1 dans le domaine de marketing.
 
 ### 4. Objectif / valeur ajoutée du projet pour le client
 
-
+Le client a besoin--
 
 ### 5. Contraintes
 
