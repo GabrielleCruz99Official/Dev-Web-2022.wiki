@@ -5,14 +5,14 @@
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
 Gabrielle Cruz | GabrielleCruz99Official | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+Matthew Everard | ematthewephec | [Lien US] | [Lien US] 
+Loic Pouplier | [pseudo] | [Lien US] | [Lien US] 
+Gregoire Antoine | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Nous avons engagé un étudiant de marketing, qui souhaite avoir un site web pour vendre un service / produit qu'il a proposé durant ses études supérieurs. Le produit est un casque VR au niveau nasal qui permet de voir des films 4DX en mode VR.
 
 ## Technologies choisies
 
@@ -35,19 +35,20 @@ Gabrielle Cruz | GabrielleCruz99Official | [Lien US] | [Lien US]
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
-
+Notre groupe a crée un serveur Discord afin de centraliser nos activités: les rendez-vous de groupe, les meetings avec le client, et surtout les fichiers et les liens que nous utilisons dans le cadre de ce projet. Nous organisons des rendez-vous une ou deux fois par semaine. 
 
 # Outils utilisés
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+Nous utilisons Git et GitHub pour heberger le repositoire de notre projet. En plus, il permet de diviser le projet et ses taches en branches, afin d'implémenter des fonctionnalités en assurant la qualité du code. Dans ce cas, nous pouvons éviter les conflits dans le code lors de déploiment.
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Nous avons divisé notre gestionnaire Trello en utilisant le template Kanban offert par le service. Cependant, nous pouvons encore diviser les taches techniques et les user stories aux coaching quand ils ont été implémentées, testées, et vérifiées.
 
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
+Nous utilisons encore quelques outils afin de nous aides dans ce projet:
+* Clockify - un gestionnaire de temps pour monitorer les progrès de chaque membre de groupe
+* Teams - pour avoir une autre mode de communication (en plus que Discord)
