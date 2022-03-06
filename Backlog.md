@@ -12,7 +12,11 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [Lorem Ipsum](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US1)
-2. [Template](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US-Template)
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+1. En tant qu'utilisateur, je souhaite voir les produits services offerts par le site afin de choisir un abonnement que je préfère. [[More]](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US1)
+2. En tant qu'utilisateur, je souhaite pouvoir choisir un abonnement afin de bénéficier les services offerts par le site. [[More]]()
+3. En tant qu'utilisateur, je souhaite visiter un panier pour confirmer les produits/abonnements choisies. [[More]]()
+4. En tant qu'utilisateur, je souhaite passer par un système de paiement afin de confirmer les achats des produits dans mon panier. [[More]]()
+5. En tant qu'utilisateur, je souhaite enregistrer sur le site afin de gérer les services que j'ai acheté dans mon panier. [[More]]()
+---
+
+[Template](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US-Template)
