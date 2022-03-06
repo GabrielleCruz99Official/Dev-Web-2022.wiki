@@ -1,10 +1,10 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : le super-user de ce projet, quelqu'un qui gère toutes les utilisateurs du site, leurs permissions et droits d'accès, et les abonnements offert dans le site.
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur enregistré : un client du site qui a décidé à engager aux services et a pris une abonnement, il a droit d'un profil et il peut changer ou annuler son abonnement. 
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur : un client prospective du site, il n'a que le droit de voir les offres et la possibilité d'enrégistrer pour pouvoir prendre une abonnement.
 
 # User Stories
 
