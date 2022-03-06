@@ -13,6 +13,6 @@
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
 1. [Lorem Ipsum](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US1)
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
+2. [Template](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US-Template)
 3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
 4. ... 
