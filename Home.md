@@ -7,7 +7,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 Gabrielle Cruz | GabrielleCruz99Official | [Lien US] | [Lien US] 
 Matthew Everard | ematthewephec | [Lien US] | [Lien US] 
 Loic Pouplier | [pseudo] | [Lien US] | [Lien US] 
-Gregoire Antoine | [pseudo] | [Lien US] | [Lien US] 
+Gregoire Antoine | [GregoireAntoine] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
