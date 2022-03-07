@@ -12,7 +12,7 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. En tant qu'utilisateur, je souhaite voir les produits services offerts par le site afin de choisir un abonnement que je préfère. [[More]](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US1)
+1. En tant qu'utilisateur, je souhaite voir les produits services offerts par le site afin de choisir un abonnement que je préfère. [[More]](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US1:-En-tant-qu'utilisateur,-je-souhaite-voir-les-produits-services-offerts-par-le-site-afin-de-choisir-un-abonnement-que-je-préfère.)
 2. En tant qu'utilisateur, je souhaite pouvoir choisir un abonnement afin de bénéficier les services offerts par le site. [[More]]()
 3. En tant qu'utilisateur, je souhaite visiter un panier pour confirmer les produits/abonnements choisies. [[More]]()
 4. En tant qu'utilisateur, je souhaite passer par un système de paiement afin de confirmer les achats des produits dans mon panier. [[More]]()
