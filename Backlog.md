@@ -21,6 +21,7 @@
 7. En tant qu'utilisateur enregistré, je souhaite voir une page de gestion d'abonnement afin de gérer mes abonnements. [[More]]()
 8. En tant qu'administrateur, j'aimerait avoir un espace admin afin de pouvoir gérer les commandes. [[More]]()
 9. En tant qu'administrateur, j'aimerais avoir un formulaire de contact afin que les clients puissent me contacter. [[More]]()
+10. En tant qu'administrateur, j'aimerais avoir une adresse électronique dédie ainsi qu'un nom de domaine. [[More]]()
 ---
 
 [Template](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US-Template)
