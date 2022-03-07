@@ -52,3 +52,4 @@ Nous avons divisé notre gestionnaire Trello en utilisant le template Kanban off
 Nous utilisons encore quelques outils afin de nous aides dans ce projet:
 * Clockify - un gestionnaire de temps pour monitorer les progrès de chaque membre de groupe
 * Teams - pour avoir une autre mode de communication (en plus que Discord)
+* Canva - Permet de faire des illustrations (logo, maquettes,....)
