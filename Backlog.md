@@ -16,7 +16,11 @@
 2. En tant qu'utilisateur, je souhaite pouvoir choisir un abonnement afin de bénéficier les services offerts par le site. [[More]]()
 3. En tant qu'utilisateur, je souhaite visiter un panier pour confirmer les produits/abonnements choisies. [[More]]()
 4. En tant qu'utilisateur, je souhaite passer par un système de paiement afin de confirmer les achats des produits dans mon panier. [[More]]()
-5. En tant qu'utilisateur, je souhaite enregistrer sur le site afin de gérer les services que j'ai acheté dans mon panier. [[More]]()
+5. En tant qu'utilisateur, je souhaite inscrire sur le site afin de gérer les services que j'ai acheté dans mon panier. [[More]]()
+6. En tant qu'utilisateur, je souhaite connecter sur le site afin de gérer mes abonnements et mon profil. [[More]]()
+7. En tant qu'utilisateur enregistré, je souhaite voir une page de gestion d'abonnement afin de gérer mes abonnements. [[More]]()
+8. En tant qu'administrateur, j'aimerait avoir un espace admin afin de pouvoir gérer les commandes. [[More]]()
+9. En tant qu'administrateur, j'aimerais avoir un formulaire de contact afin que les clients puissent me contacter. [[More]]()
 ---
 
 [Template](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US-Template)
