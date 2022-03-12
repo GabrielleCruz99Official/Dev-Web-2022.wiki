@@ -6,17 +6,17 @@
 
 # Backend
 
-**[Technologie choisie]**
+**Node.js**
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+| Technologie    | Laravel                                                                                                                                                        | Node.js                                                                                                                                                                                               | Ruby on Rails                                                               | Django                                                                                                           |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|
+| Langage        | PHP                                                                                                                                                            | Javascript                                                                                                                                                                                            | Ruby                                                                        | Python                                                                                                           |
+| Architecture   | MVC                                                                                                                                                            | Orienté événement                                                                                                                                                                                     | MVC                                                                         | MVT                                                                                                              |
+| Avantages      | - simple - documentation extensive car open-source - évolutif - fléxible à cause d'architecture MVC - modulable - intégration facile de logic dans le site web | - haute performance - customisation extensive grâce au gestionnaire de package (npm) - support exhaustive avec les librairies - excellent pour la création de l'API - gestion responsive des requêtes | - Efficace - Développement rapide - Excellent pour les grosses applications | - Facile à apprendre - Collaboration avec des bases des données relationnels - Évolutif - Documentation détaillé |
+| Inconveniences | - manque des outils intégrés - besoin d'importation des outils third-party pour customiser le site web                                                         | - programmation asynchrone - un seul thread, incompatibles avec des CPU intensives                                                                                                                    | - Pas assez de documentation - Lente - Pas trés évolutif                    | - Monolithique - Ne pas performant avec des petites applications - Difficile à implémenter                       |
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
 
 2. Organisation du code
 
