@@ -8,6 +8,7 @@ Si document publié :
 
 
 ***
+## Backend
 1. Davidson, A. (2021, 23 avril). Laravel vs NodeJS : Which One is Better? CodersEra. Consulté le 12 mars 2022, à l’adresse https://codersera.com/blog/laravel-vs-node-js-which-one-is-better/
 2. J. (2021, 9 juillet). PHP vs. Ruby vs. Node.js – What is Best for your Project in 2021 ? | GBKSOFT. Software Development and Tech Blog : Articles, News. Consulté le 12 mars 2022, à l’adresse https://gbksoft.com/blog/php-vs-ruby-vs-node-js/
 3. Pedamkar, P. (2021, 18 mars). laravel vs Ruby on Rails. EDUCBA. Consulté le 12 mars 2022, à l’adresse https://www.educba.com/laravel-vs-ruby-on-rails/
