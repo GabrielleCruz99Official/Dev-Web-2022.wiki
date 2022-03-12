@@ -28,7 +28,7 @@ Nous avons engagé un étudiant de marketing, qui souhaite avoir un site web pou
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://trello.com/b/2x4zsqMU/dev-3-group-1-2021-22)
+* [Gestionnaire de tâches](https://github.com/GabrielleCruz99Official/Dev-Web-2022/projects/1)
 * [Gestionnaire de temps](https://app.clockify.me/reports/summary?start=2022-01-01T00:00:00.000Z&end=2022-12-31T23:59:59.999Z)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
