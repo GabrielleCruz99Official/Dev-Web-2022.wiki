@@ -9,6 +9,9 @@ Si document publié :
 
 ***
 ## Backend
+
+### Recherche
+
 1. Davidson, A. (2021, 23 avril). Laravel vs NodeJS : Which One is Better? CodersEra. Consulté le 12 mars 2022, à l’adresse https://codersera.com/blog/laravel-vs-node-js-which-one-is-better/
 2. J. (2021, 9 juillet). PHP vs. Ruby vs. Node.js – What is Best for your Project in 2021 ? | GBKSOFT. Software Development and Tech Blog : Articles, News. Consulté le 12 mars 2022, à l’adresse https://gbksoft.com/blog/php-vs-ruby-vs-node-js/
 3. Pedamkar, P. (2021, 18 mars). laravel vs Ruby on Rails. EDUCBA. Consulté le 12 mars 2022, à l’adresse https://www.educba.com/laravel-vs-ruby-on-rails/
@@ -17,3 +20,8 @@ Si document publié :
 6. GeeksforGeeks. (2021, 8 octobre). Which One is Most Demanding Back-End Web Framework between Laravel, Node.js and Django ? Consulté le 12 mars 2022, à l’adresse https://www.geeksforgeeks.org/which-one-is-most-demanding-back-end-web-framework-between-laravel-node-js-and-django/
 7. Arkhipov, A. (2022, 16 janvier). The 8 Best Web Development Frameworks in 2022 — TechMagic. Blog | TechMagic. Consulté le 12 mars 2022, à l’adresse https://www.techmagic.co/blog/the-8-best-frameworks-for-web-development-in-2020/
 8. Pedamkar, P. (2021b, mars 22). Node JS vs Ruby on Rails. EDUCBA. Consulté le 12 mars 2022, à l’adresse https://www.educba.com/node-js-vs-ruby-on-rails/
+
+### Installation
+9. https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
+10. https://reactjs.org/tutorial/tutorial.html
+11.
