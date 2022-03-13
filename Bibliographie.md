@@ -29,6 +29,7 @@ Si document publié :
 14. Peterson, R. (2022, 26 février). MariaDB vs MySQL : What is the Difference Between MariaDB and MySQL. Guru99. Consulté le 13 mars 2022, à l’adresse https://www.guru99.com/mariadb-vs-mysql.html
 15. Crowell, W. (2021, 9 septembre). PostgreSQL vs. MariaDB : Features, Performance, Use Cases. OpenLogic by Perforce. Consulté le 13 mars 2022, à l’adresse https://www.openlogic.com/blog/postgresql-vs-mariadb
 16. GeeksforGeeks. (2021a, août 3). Difference between PostgreSQL and MongoDB. Consulté le 13 mars 2022, à l’adresse https://www.geeksforgeeks.org/difference-between-postgresql-and-mongodb/
+17. MySQL Advantages and Disadvantages - techstrikers.com. (s. d.). TechStrikers. Consulté le 13 mars 2022, à l’adresse https://www.techstrikers.com/MySQL/advantages-and-disadvantages-of-mysql.php
 
 ### Installation
 * Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
