@@ -10,8 +10,7 @@ Si document publié :
 ***
 ## Backend
 
-### Recherche
-
+### Recherche Web Server
 1. Davidson, A. (2021, 23 avril). Laravel vs NodeJS : Which One is Better? CodersEra. Consulté le 12 mars 2022, à l’adresse https://codersera.com/blog/laravel-vs-node-js-which-one-is-better/
 2. J. (2021, 9 juillet). PHP vs. Ruby vs. Node.js – What is Best for your Project in 2021 ? | GBKSOFT. Software Development and Tech Blog : Articles, News. Consulté le 12 mars 2022, à l’adresse https://gbksoft.com/blog/php-vs-ruby-vs-node-js/
 3. Pedamkar, P. (2021, 18 mars). laravel vs Ruby on Rails. EDUCBA. Consulté le 12 mars 2022, à l’adresse https://www.educba.com/laravel-vs-ruby-on-rails/
@@ -21,7 +20,12 @@ Si document publié :
 7. Arkhipov, A. (2022, 16 janvier). The 8 Best Web Development Frameworks in 2022 — TechMagic. Blog | TechMagic. Consulté le 12 mars 2022, à l’adresse https://www.techmagic.co/blog/the-8-best-frameworks-for-web-development-in-2020/
 8. Pedamkar, P. (2021b, mars 22). Node JS vs Ruby on Rails. EDUCBA. Consulté le 12 mars 2022, à l’adresse https://www.educba.com/node-js-vs-ruby-on-rails/
 
+### Recherche Database
+9. Gupta, K. (2017, 22 juillet). MariaDB vs. MySQL vs. PostgreSQL In-Depth Comparison. Developers, Designers & Freelancers – FreelancingGig. Consulté le 13 mars 2022, à l’adresse https://www.freelancinggig.com/blog/2017/07/22/mariadb-vs-mysql-vs-postgresql-depth-comparison/
+10. MariaDB vs. MySQL vs. PostgreSQL Comparison. (s. d.). DB Engines. Consulté le 13 mars 2022, à l’adresse https://db-engines.com/en/system/MariaDB%3BMySQL%3BPostgreSQL
+11. Vital Beats. (s. d.). MariaDB vs MySQL vs PostgreSQL | What are the differences? StackShare. Consulté le 13 mars 2022, à l’adresse https://stackshare.io/stackups/mariadb-vs-mysql-vs-postgresql
+
 ### Installation
-9. Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
-10. Tutorial : Intro to –. (s. d.). React. Consulté le 13 mars 2022, à l’adresse https://reactjs.org/tutorial/tutorial.html
-11.
+12. Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
+13. Tutorial : Intro to –. (s. d.). React. Consulté le 13 mars 2022, à l’adresse https://reactjs.org/tutorial/tutorial.html
+14. 
