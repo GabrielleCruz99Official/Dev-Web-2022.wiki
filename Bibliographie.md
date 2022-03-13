@@ -30,6 +30,7 @@ Si document publié :
 15. Crowell, W. (2021, 9 septembre). PostgreSQL vs. MariaDB : Features, Performance, Use Cases. OpenLogic by Perforce. Consulté le 13 mars 2022, à l’adresse https://www.openlogic.com/blog/postgresql-vs-mariadb
 16. GeeksforGeeks. (2021a, août 3). Difference between PostgreSQL and MongoDB. Consulté le 13 mars 2022, à l’adresse https://www.geeksforgeeks.org/difference-between-postgresql-and-mongodb/
 17. MySQL Advantages and Disadvantages - techstrikers.com. (s. d.). TechStrikers. Consulté le 13 mars 2022, à l’adresse https://www.techstrikers.com/MySQL/advantages-and-disadvantages-of-mysql.php
+18. PostgreSQL : a closer look at the object-relational database management system. (2022, 3 mars). IONOS Digitalguide. Consulté le 13 mars 2022, à l’adresse https://www.ionos.com/digitalguide/server/know-how/postgresql/
 
 ### Installation
 * Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
