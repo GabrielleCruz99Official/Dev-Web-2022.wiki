@@ -22,6 +22,6 @@ Si document publié :
 8. Pedamkar, P. (2021b, mars 22). Node JS vs Ruby on Rails. EDUCBA. Consulté le 12 mars 2022, à l’adresse https://www.educba.com/node-js-vs-ruby-on-rails/
 
 ### Installation
-9. https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
-10. https://reactjs.org/tutorial/tutorial.html
+9. Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
+10. Tutorial : Intro to –. (s. d.). React. Consulté le 13 mars 2022, à l’adresse https://reactjs.org/tutorial/tutorial.html
 11.
