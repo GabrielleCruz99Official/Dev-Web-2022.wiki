@@ -24,8 +24,12 @@ Si document publié :
 9. Gupta, K. (2017, 22 juillet). MariaDB vs. MySQL vs. PostgreSQL In-Depth Comparison. Developers, Designers & Freelancers – FreelancingGig. Consulté le 13 mars 2022, à l’adresse https://www.freelancinggig.com/blog/2017/07/22/mariadb-vs-mysql-vs-postgresql-depth-comparison/
 10. MariaDB vs. MySQL vs. PostgreSQL Comparison. (s. d.). DB Engines. Consulté le 13 mars 2022, à l’adresse https://db-engines.com/en/system/MariaDB%3BMySQL%3BPostgreSQL
 11. Vital Beats. (s. d.). MariaDB vs MySQL vs PostgreSQL | What are the differences? StackShare. Consulté le 13 mars 2022, à l’adresse https://stackshare.io/stackups/mariadb-vs-mysql-vs-postgresql
+12. Plesky, E. (2021, 9 juillet). MongoDB vs MariaDB : Which is Right for You? Plesk. Consulté le 13 mars 2022, à l’adresse https://www.plesk.com/blog/various/mariadb-vs-mongodb/
+13. PostgreSQL vs. MySQL : What You Need to Know | Blog | Fivetran. (s. d.). FiveTran. Consulté le 13 mars 2022, à l’adresse https://www.fivetran.com/blog/postgresql-vs-mysql
+14. Peterson, R. (2022, 26 février). MariaDB vs MySQL : What is the Difference Between MariaDB and MySQL. Guru99. Consulté le 13 mars 2022, à l’adresse https://www.guru99.com/mariadb-vs-mysql.html
+15. Crowell, W. (2021, 9 septembre). PostgreSQL vs. MariaDB : Features, Performance, Use Cases. OpenLogic by Perforce. Consulté le 13 mars 2022, à l’adresse https://www.openlogic.com/blog/postgresql-vs-mariadb
 
 ### Installation
-12. Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
-13. Tutorial : Intro to –. (s. d.). React. Consulté le 13 mars 2022, à l’adresse https://reactjs.org/tutorial/tutorial.html
-14. 
+* Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
+* Tutorial : Intro to –. (s. d.). React. Consulté le 13 mars 2022, à l’adresse https://reactjs.org/tutorial/tutorial.html
+* 
