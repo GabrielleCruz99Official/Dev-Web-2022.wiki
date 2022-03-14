@@ -2,23 +2,27 @@
 
 ### 1. Contexte
 
-Sensoria est une service mensuelle, où un client loue une casque VR au niveau nasal. Le but de ce casque est de permettre le client de voir des films 4DX en mode VR à la maison. 
+Le projet consiste en une box mensuelle qui contient un film ainsi que des pods qui diffuse des odeurs durant le film 
+ La Box contient les pods odorants ainsi que les liens pour regarder les films en streaming. 
+Les pods ont besoins d’un casque nasal.
+Pour Le casque Nasal est fourni lors de l’achat de la première box 
 
 ### 2. Présentation du client et de son domaine d'activité
 
-Notre client est un étudiant de Bac 1 dans le domaine de marketing.
+Notre client est le Projet Sensoria. Représenté par Ryan Everard, étudiant de Bac 1 Marketing à L’Ephec.
 
 ### 3. Description du besoin
 
-Le client voulait un site web pour démontrer et vendre le produit Sensoria.
+Le client voudrait un site web pour faire la promotion du projet et vendre Sensoria. 
+Ainsi que pour avoir un visuel des commandes en cours.
 
 ### 4. Objectif / valeur ajoutée du projet pour le client
 
-Le site web fera à la fois d'un site vitrine et d'un site de vente pour le produit Sensoria.
+Le site web fera à la fois d'un site vitrine et d'un site de vente pour le produit Sensoria. L’objectif à termes est que ce site permette de renseigner un client potentiel qui aimerais avoir des informations sur une éventuelle commande.
 
 ### 5. Contraintes
 
-Notre client n'a pas décrit des contraintes pour ce projet.
+Le client a émis pour contrainte de prendre le vps ainsi que l’adresse mail chez un fournisseur bien spécifique afin de pouvoir gérer depuis son espace client. Utiliser un maximum de License GNU/GLP afin d’éviter de payer des licences.
 
 # Contacts avec le client
 
@@ -49,6 +53,6 @@ Notre premier rendez-vous avec le client a pour but de focaliser et développer 
 
 ### 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+Le design doit rester simple, "joli" et efficace afin de concentrer le client sur le projet et ne pas avoir de distraction. Le client est en réflexion sur la couleur de maquette 
 
 
