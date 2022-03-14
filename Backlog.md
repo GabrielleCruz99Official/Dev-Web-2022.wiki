@@ -17,7 +17,7 @@
 3. En tant qu’utilisateur, j’aimerais pouvoir cliquer sur les produits proposés afin d’avoir accès à une page descriptive détaillée de chaque produit. [[More]]()
 4. En tant qu’utilisateur, j’aimerais avoir accès à une page « panier » afin de voir les services/produits que je souhaite acheter. [[More]]()
 5. En tant qu’utilisateur, j’aimerais pouvoir avoir accès à une page de commande de mon panier afin de procéder à l’achat du service choisi (US perso: Gabrielle). [[More]]()
-6.En tant qu’utilisateur, j’aimerais avoir accès à une page de paiement afin de payer le service auquel de souscris. (US Perso: Matthew) [[More]]()
+6. En tant qu’utilisateur j’aimerais avoir accès à une page de paiement afin de payer le service auquel de souscris. (US Perso: Matthew) En tant qu’utilisateur j’aimerais avoir accès à une page de paiement afin de payer le service auquel de souscris. (US Perso: Matthew) [[More]]()
 7. En tant qu’utilisateur, j’aimerais accéder à une page qui me donne le choix entre une connexion (dans le cas où je possède un compte) ou une inscription (dans le cas où je suis nouveau client) afin de pouvoir consommer sur le site de vente. [[More]]()
 8. En tant qu’utilisateur enregistré, j’aimerais pouvoir remplir le formulaire de connexion avec mon identifiant et mon mot de passe afin de me login sur mon profil utilisateur. [[More]]()
 9. En tant qu’utilisateur, j’aimerais pouvoir remplis un formulaire d’inscription afin de me créer un profil utilisateur. [[More]]()
