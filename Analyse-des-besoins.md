@@ -32,11 +32,11 @@ Notre premier rendez-vous avec le client a pour but de focaliser et développer 
 
 ### 3. Compte-rendu des contacts avec le client
 
-| Date       | Éléments discutés | Feedback du client                   |
-|------------|-------------------|--------------------------------------|
-| 17/02/2022 | Sujet du projet   | Changement: Box techno vers Sensoria |
-|            |                   |                                      |
-|            |                   |                                      |
+| Date       | Éléments discutés | Feedback du client                         |
+|------------|-------------------|--------------------------------------------|
+| 17/02/2022 | Sujet du projet   | Changement: Box techno vers Sensoria       |
+| 12/03/2022 |Interface Graphique| code couleur bonne idée mais ne plait pas  |
+|            |                   |                                            |
 
 
 # [Backlog](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/Backlog)
