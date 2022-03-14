@@ -17,13 +17,12 @@ Nous avons engagé un étudiant de marketing, qui souhaite avoir un site web pou
 ## Technologies choisies
 
 * Backend : Node.js  
-* Frontend : React boostrap
-
+* Frontend : React + Bootstrap
+* Database : MariaDB
 
 ## Site du projet
 
 [Accès au site du projet](https://url_to_fill)
-
 
 
 ## Liens vers les outils
@@ -31,11 +30,10 @@ Nous avons engagé un étudiant de marketing, qui souhaite avoir un site web pou
 * [Gestionnaire de tâches](https://github.com/GabrielleCruz99Official/Dev-Web-2022/projects/1)
 * [Gestionnaire de temps](https://app.clockify.me/reports/summary?start=2022-01-01T00:00:00.000Z&end=2022-12-31T23:59:59.999Z)
 * [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
 
 # Organisation du groupe
 
-Notre groupe a crée un serveur Discord afin de centraliser nos activités: les rendez-vous de groupe, les meetings avec le client, et surtout les fichiers et les liens que nous utilisons dans le cadre de ce projet. Nous organisons des rendez-vous une ou deux fois par semaine. 
+Notre groupe a crée un serveur Discord afin de centraliser nos activités: les rendez-vous de groupe, les meetings avec le client, et surtout les fichiers et les liens que nous utilisons dans le cadre de ce projet. Nous organisons deux séances de travail par semaine: le mercredi soir de 17h à 19h-20h en rendant compte d'un membre en MES, et le dimanche matin à partir de 10h jusqu'à 15h.
 
 # Outils utilisés
 
