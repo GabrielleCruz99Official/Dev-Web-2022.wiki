@@ -23,7 +23,7 @@ Pour notre backend, il y a quelques technologies qui seront intérrésantes pour
 ```
 Dev-Web-2022/
 ├─ backend/
-│  ├─ server.js
+│  ├─ index.js
 ├─ frontend/
 │  ├─ src/
 │  │  ├─ index.css
@@ -37,7 +37,7 @@ Dev-Web-2022/
 ### Explication
 * Le dossier `node_modules` contient tous les modules que nous utilisons dans Node.js.
 * Le fichier `package.json` permet de référencer le nom, la version, ainsi qu'une description du projet. Il permet également de créer des scripts que l'on peut ensuite appeler via la commande "npm" mais aussi de lister tout les packages installer dans NodeJS.
-* Le dossier `backend` qui sert à contenir les fichiers backend du site web. Il contient le fichier `server.js` qui sert à démarrer le server web grâce au module Express et ce via la commande "node server.js". 
+* Le dossier `backend` qui sert à contenir les fichiers backend du site web. Il contient le fichier `server.js` qui sert à démarrer le server web grâce au module Express et ce via la commande "node backend/index.js". 
 * Finalement, nous retrouvons un dossier `frontend` qui contient lui-même deux sous-dossier, le premier appeler `src` qui stock tout les fichiers Javascript et CSS que nous avons besoin pour le site web et le second appeler `public` qui lui stock toutes les images et icons.
 
 3. Diagramme de classes UML
