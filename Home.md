@@ -41,11 +41,11 @@ Notre groupe a crée un serveur Discord afin de centraliser nos activités: les 
 
 ## Git 
 
-Nous utilisons Git et GitHub pour heberger le repositoire de notre projet. En plus, il permet de diviser le projet et ses taches en branches, afin d'implémenter des fonctionnalités en assurant la qualité du code. Dans ce cas, nous pouvons éviter les conflits dans le code lors de déploiment.
+Nous utilisons Git et GitHub pour héberger et collaborer sur notre projet. En plus, il permet de diviser le projet et ses taches en branches, afin d'implémenter des fonctionnalités en assurant la qualité du code grâce au commit, review,..... . Dans ce cas, nous pouvons éviter les conflits dans le code lors de déploiement.
 
 ## Gestionnaire de tâches
 
-Nous avons divisé notre gestionnaire Trello en utilisant le template Kanban offert par le service. Cependant, nous pouvons encore diviser les taches techniques et les user stories aux coaching quand ils ont été implémentées, testées, et vérifiées.
+Nous avons divisé notre projet en US qui sont disponible sur le gestionnaire Github Project. Cependant, nous pouvons encore diviser les taches techniques et les user stories aux coaching quand ils ont été implémentée, testées, et vérifiées.
 
 ## Autres outils
 
