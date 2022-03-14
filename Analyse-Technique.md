@@ -20,8 +20,25 @@ Pour notre backend, il y a quelques technologies qui seront intérrésantes pour
 | Inconveniences | - manque des outils intégrés - besoin d'importation des outils third-party pour customiser le site web                                                         | - programmation asynchrone - un seul thread, incompatibles avec des outils qui ont besoin des CPU intensives                                                                                                                    | - Pas assez de documentation - Lente [8] - Pas trés évolutif                 | - Monolithique - Ne pas performant avec des petites applications - Difficile à implémenter                       |
 
 2. Organisation du code
-
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+```
+Dev-Web-2022/
+├─ backend/
+│  ├─ server.js
+├─ frontend/
+│  ├─ src/
+│  │  ├─ index.css
+│  │  ├─ index.js
+│  ├─ public/
+│  │  ├─ favicon.ico
+│  │  ├─ index.html
+├─ node_modules/
+├─ package.json
+```
+### Explication
+* Le dossier `node_modules` contient tous les modules que nous utilisons dans Node.js.
+* Le fichier `package.json` permet de référencer le nom, la version, ainsi qu'une description du projet. Il permet également de créer des scripts que l'on peut ensuite appeler via la commande "npm" mais aussi de lister tout les packages installer dans NodeJS.
+* Le dossier `backend` qui sert à contenir les fichiers backend du site web. Il contient le fichier `server.js` qui sert à démarrer le server web grâce au module Express et ce via la commande "node server.js". 
+* Finalement, nous retrouvons un dossier `frontend` qui contient lui-même deux sous-dossier, le premier appeler `src` qui stock tout les fichiers Javascript et CSS que nous avons besoin pour le site web et le second appeler `public` qui lui stock toutes les images et icons.
 
 3. Diagramme de classes UML
 
