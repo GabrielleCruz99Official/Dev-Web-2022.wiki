@@ -33,6 +33,7 @@ Si document publié :
 18. PostgreSQL : a closer look at the object-relational database management system. (2022, 3 mars). IONOS Digitalguide. Consulté le 13 mars 2022, à l’adresse https://www.ionos.com/digitalguide/server/know-how/postgresql/
 19. Editor. (2019, 15 octobre). Comparing Database Management Systems : MySQL, PostgreSQL, MSSQL Server, MongoDB, Elasticsearch and others. AltexSoft. Consulté le 13 mars 2022, à l’adresse https://www.altexsoft.com/blog/business/comparing-database-management-systems-mysql-postgresql-mssql-server-mongodb-elasticsearch-and-others/
 20. Jethva, H. (2021, 28 septembre). MariaDB vs MySQL – What’s the Difference ? (Pros and Cons). Cloud Infrastructure Services. Consulté le 13 mars 2022, à l’adresse https://cloudinfrastructureservices.co.uk/mariadb-vs-mysql/
+21. Techopedia. (2011, 20 septembre). GNU General Public License (GPL). Techopedia.Com. Consulté le 13 mars 2022, à l’adresse https://www.techopedia.com/definition/3501/gnu-general-public-license-gpl
 
 ### Installation
 * Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
