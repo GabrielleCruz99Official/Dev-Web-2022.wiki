@@ -33,7 +33,7 @@ Nous avons engagé un étudiant de marketing, qui souhaite avoir un site web pou
 
 # Organisation du groupe
 
-Notre groupe a crée un serveur Discord afin de centraliser nos activités: les rendez-vous de groupe, les meetings avec le client, et surtout les fichiers et les liens que nous utilisons dans le cadre de ce projet. Nous organisons deux séances de travail par semaine: le mercredi soir de 17h à 19h-20h en rendant compte d'un membre en MES, et le dimanche matin à partir de 10h jusqu'à 15h.
+Notre groupe a crée un serveur Discord afin de centraliser nos activités: les rendez-vous de groupe, les meetings avec le client, et surtout les fichiers et les liens que nous utilisons dans le cadre de ce projet. Nous organisons deux séances de travail par semaine: le mercredi soir de 17h à 19h-20h en rendant compte d'un membre en MES, et le dimanche matin à partir de 10h jusqu'à 15h. Lors des séances, nous allons se rencontrer dans un salon vocal dans notre groupe Discord pour faire des discussions et du travail.
 
 # Outils utilisés
 
