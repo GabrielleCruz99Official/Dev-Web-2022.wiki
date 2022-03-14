@@ -16,9 +16,9 @@ Nous avons engagé un étudiant de marketing, qui souhaite avoir un site web pou
 
 ## Technologies choisies
 
-* Backend : Django (pour le moment) 
+* Backend : Node.js  
 * Frontend : React boostrap
-* ... 
+
 
 ## Site du projet
 
