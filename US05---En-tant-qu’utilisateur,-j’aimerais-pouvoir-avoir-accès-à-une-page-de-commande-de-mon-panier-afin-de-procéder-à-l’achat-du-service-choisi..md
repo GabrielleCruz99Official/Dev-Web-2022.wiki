@@ -1,4 +1,8 @@
 # Description, intérêt et objectif
+US Perso
+Auteur:  Gabrielle Cruz
+
+
 
 [Explication détaillée de la fonctionnalité]
 
