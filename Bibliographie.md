@@ -8,6 +8,11 @@ Si document publié :
 
 
 ***
+# Analyse Technique
+
+## Architecture Application Web
+1. G. (2019, 25 novembre). How Web Apps Work - Web Application Architecture Simplified | Reinvently. Reinvently | Mobile App Design and Development. Consulté le 15 mars 2022, à l’adresse https://reinvently.com/blog/fundamentals-web-application-architecture/
+
 ## Backend
 
 ### Recherche Web Server
