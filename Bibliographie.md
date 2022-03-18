@@ -43,4 +43,4 @@ Si document publié :
 ### Installation
 * Barger, R. (2021, 4 février). How to Create a React App with a Node Backend : The Complete Guide. freeCodeCamp.Org. Consulté le 13 mars 2022, à l’adresse https://www.freecodecamp.org/news/how-to-create-a-react-app-with-a-node-backend-the-complete-guide/
 * Tutorial : Intro to –. (s. d.). React. Consulté le 13 mars 2022, à l’adresse https://reactjs.org/tutorial/tutorial.html
-* 
+* npm : body-parser. (2022, 16 février). Npm. Consulté le 18 mars 2022, à l’adresse https://www.npmjs.com/package/body-parser
