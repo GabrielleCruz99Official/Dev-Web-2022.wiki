@@ -93,7 +93,7 @@ Pour notre base de données, nous avons comparé quatres logiciels populaires au
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 3. Organisation du code
-
+```
 Dev-Web-2022/
 ├─ backend/
 │  ├─ index.js
@@ -108,7 +108,7 @@ Dev-Web-2022/
 │  │  ├─ index.html
 ├─ node_modules/
 ├─ package.json
-
+```
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
 4. Apparence
