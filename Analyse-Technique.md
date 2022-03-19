@@ -94,6 +94,21 @@ Pour notre base de données, nous avons comparé quatres logiciels populaires au
 
 3. Organisation du code
 
+Dev-Web-2022/
+├─ backend/
+│  ├─ index.js
+├─ frontend/
+│  ├─ src/
+│  │  ├─ App.css
+│  │  ├─ App.js
+│  │  ├─ index.css
+│  │  ├─ index.js
+│  ├─ public/
+│  │  ├─ favicon.ico
+│  │  ├─ index.html
+├─ node_modules/
+├─ package.json
+
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
 
 4. Apparence
