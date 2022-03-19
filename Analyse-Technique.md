@@ -99,6 +99,9 @@ Dev-Web-2022/
 │  ├─ index.js
 ├─ frontend/
 │  ├─ src/
+│  │  ├─ Components/
+│  │  │  ├─ component1.js
+│  │  │  ├─ component2.js
 │  │  ├─ App.css
 │  │  ├─ App.js
 │  │  ├─ index.css
