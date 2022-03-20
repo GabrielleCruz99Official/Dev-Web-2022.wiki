@@ -2,7 +2,11 @@
 
 ![architecture](https://user-images.githubusercontent.com/47248597/159041221-a29fc394-9d25-4c0f-b747-73aac5dbaf2f.png)
 
-[Explication textuelle du schéma]
+Notre architecture consiste de deux choses : un backend et un frontend. 
+
+Le frontend est le côté client du site web. Il est le vitrine du site web dans lequel l'utilisateur peut interagir aux éléments du site. Le frontend est composé de HTML, CSS, et Javascript, et son but est de prendre l'info des utilisateurs. Lorsqu'il reçoit des données de l'utilisateur, il envoi ces données sur la forme des requêtes au backend.
+
+Le backend est le côté serveur du site web. Il n'est pas accessible aux utilisateurs car il héberge et gére les informations qu'il reçoit. Il gére les requêtes HTTP appelées par l'user - qui demandent de recuperer des données spécifiques au système fichier (HTML, CSS, ou des images) ou la base des données. Ces requêtes peuvent être authorisées ou pas, et le backend envoiera une réponse au frontend, qui l'affiche à l'utilisateur.
 
 # Backend
 
