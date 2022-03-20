@@ -47,13 +47,20 @@ La page de commande ne sera accessible qu’en présence des articles dans le pa
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+### Maquette de page avec un user enregistré
+![Maquette de page avec un user enregistré](https://cdn.discordapp.com/attachments/913185675073970249/955231029608738876/mockup_logged_in_user_with_address.png)
+
+### Maquette de page avec un user non-enregistré
+![Maquette de page avec un user non-enregistré](https://cdn.discordapp.com/attachments/913185675073970249/955232405122326648/mockup_non_user.png)
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* [ ] L'installation du frontend et du backend
+* [ ] L'installation de database
+* [ ] La création de la page de vente/produits et l'onglet du panier
+* [ ] Une route dans l'API
 
 ## Utilisation de l'API
 
