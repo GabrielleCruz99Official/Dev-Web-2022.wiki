@@ -2,11 +2,12 @@
 
 ### 1. Contexte
 
+Sensoria propose à des personnes en recherche d’évasion, un dispositif de réalité augmentée 4DX leur permettant une immersion plus accrue dans leurs expériences cinématographiques et vidéo-ludique, et ce, tout en restant chez soi. 
 Le projet consiste en une box mensuelle qui contient un film ainsi que des pods qui diffuse des odeurs durant le film 
  La Box contient les pods odorants ainsi que les liens pour regarder les films en streaming. 
 Les pods ont besoins d’un casque nasal.
 Pour Le casque Nasal est fourni lors de l’achat de la première box 
-Sensoria propose à des personnes en recherche d’évasion, un dispositif de réalité augmentée 4DX leur permettant une immersion plus accrue dans leurs expériences cinématographiques et vidéo-ludique, et ce, tout en restant chez soi. 
+
 
 ### 2. Présentation du client et de son domaine d'activité
 
