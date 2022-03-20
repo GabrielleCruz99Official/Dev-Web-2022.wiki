@@ -16,7 +16,7 @@ Notre client est le Projet Sensoria. Représenté par Ryan Everard, étudiant de
 ### 3. Description du besoin
 
 Le client voudrait un site web pour faire la promotion du projet et vendre Sensoria. 
-Ainsi que pour avoir un visuel des commandes en cours.
+Ainsi que pour avoir un visuel des commandes en cours. Le client doit pouvoir trouver sur le site web des information décrivant le projet et savoir quand se termine la commande de la box du mois
 
 ### 4. Objectif / valeur ajoutée du projet pour le client
 
