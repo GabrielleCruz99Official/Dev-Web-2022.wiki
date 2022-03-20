@@ -3,9 +3,12 @@ US Perso
 
 Auteur:  Gabrielle Cruz
 
+Cette User Story consiste d'abord de l'affichage d'un rapport global du panier d'un utilisateur, qui montre les services et les produits choisis dans la page vente, et leurs prix. Le rapport restera pour la durée de la session d’utilisateur, et se videra après 5-10 minutes d’inactivité. L’utilisateur décrit dans cette User Story est soit un utilisateur normal, soit un utilisateur inscrit dans le site.
 
+Deuxièmement, l’User Story consiste d’un formulaire qui consiste des champs pour les informations de contact (e.g. mail, numéro téléphone ou gsm) et l’adresse de l’utilisateur. Cette étape est nécessaire pour pouvoir contacter l’utilisateur lors de la livraison des produits. Cependant, ces informations sont privées, donc il faut respecter le règlement RGPD.
 
-[Explication détaillée de la fonctionnalité]
+Finalement, l’User Story consiste en quelques boutons. Ces boutons peuvent : soit confirmer l’achat des produits et rediriger l’utilisateur vers le page de paiement, soit permettre à l'utilisateur de sortir de la page de commande.
+
 
 # Critères d'acceptation
 
@@ -13,13 +16,14 @@ Auteur:  Gabrielle Cruz
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Lorsque l’utilisateur clique sur le bouton « Checkout » sous l’onglet du panier, il est redirigé vers la page de commande, où il trouve un rapport global de son panier, le formulaire de contact, et les boutons de confirmation et de retour.
+* Lorsque l’utilisateur affiche le formulaire de contact dans le page de contact : 
+    - Si l’utilisateur est connecté au site, le formulaire sera remplacé par une liste d'adresse, où l'utilisateur peut choisir l'adresse de facturation.
+    - Si l'utilisateur n'est pas connecté au site, le formulaire sera vide et l’utilisateur doit remplir les champs par les informations de contact.
+        + Si les informations remplies respectent le format demandé et ne constituent pas un doublon avec le DB, elles seront sauvegardées sur le profil d’utilisateur lors du paiement.
+        + Si les informations ne sont pas conformes, un pop-up d’erreur s’affiche et invite l’utilisateur à corriger les informations en mettant en rouge les informations concernées.
+* Lorsque l’utilisateur clique sur le bouton “Retour” sur le pied de la page de contact, l’utilisateur sera redirigé à la page de vente, en gardant les articles mis dans le panier.
+* Lorsque l’utilisateur clique sur le bouton “Payer” sur le pied de la page de contact, l’utilisateur sera redirigé à la page de paiement, avec le sous-totale de son panier.
 
 ## Validations génériques
 
