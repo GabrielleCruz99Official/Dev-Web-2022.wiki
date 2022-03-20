@@ -35,6 +35,9 @@ Tant que notre client est aussi un étudiant comme nous, il faut trouver des pla
 
 Notre premier rendez-vous avec le client a pour but de focaliser et développer le sujet que nous voulons proposer. Notre premiere idée était une boîte techno qui offre des produits ou des services mensuelles aux clients. Cependant, nous n'avons pas atteint un accord avec certaines points, surtout sur les fonctionnalités à implémenter. Le client a proposé de développer un site web pour son produit Sensoria, et nous avons decidé de faire ceci au lieu de box techno.
 
+### 2. Compte-rendu des contacts avec le client - 12/03/2022
+Nous avons eu le client pour avoir des informations sur son projet. Nous en avons profité pour lui montrer l'avancement du projet. Nous lui avons communiquer les Identifiants de connexion à l'adresse mail ainsi que nous lui avons montré le nom de domaine ainsi que le vps que nous avons commandé pour satisfaire à ses contraintes. Le client à vu la maquettes et nous as fait par qu'il souhaiterais un code couleur différents. 
+
 ### 3. Compte-rendu des contacts avec le client
 
 | Date       | Éléments discutés | Feedback du client                         |
@@ -54,6 +57,7 @@ Notre premier rendez-vous avec le client a pour but de focaliser et développer 
 
 ### 2. Design 
 
-Le design doit rester simple, "joli" et efficace afin de concentrer le client sur le projet et ne pas avoir de distraction. Le client est en réflexion sur la couleur de maquette 
+Le design doit rester simple, "joli" et efficace afin de concentrer le client sur le projet et ne pas avoir de distraction. Le client est en réflexion sur la couleur de maquette.
+Màj: le client aimerait un code couleur orienté noir et jaune avec du blanc pour des images de type: dessins
 
 
