@@ -85,15 +85,16 @@ Pour notre base de données, nous avons comparé quatres logiciels populaires au
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+**React (ou ReactJS)**
 
 1. Justification du choix du framework JS
 
+Concernant le frontend de notre projet nous avons décidé d'utiliser la librairie React. Nous avons tout d'abord réduit nos choix entre les 3 technologies frontend les plus utilisées comme noté plus bas. Le choix devait donc se faire entre Vue, Angular ou React. Nous avons tout d'abord éliminé assez rapidement Angular car bien que ce framework soit très répandu et qu'il ait largement fait ses preuves, l'apprentissage est long et plus fastidieux que les deux autres et le framework est beaucoup plus lourd que ses compétiteurs ce qui le rend utile sur des projets de plus grande complexité que le nôtre. Ensuite nous avons du choisir entre Vue et React. Vue est assez récent et bien qu'il soit simple à apprendre et le plus léger des 3, il manque un petit peu de documentation et il est moins répandu que React ce qui rend la recherche plus fastidieuse en cas de pépin. Pour conclure, nous avons choisi React pour sa bonne documentation, sa facilité d'apprentissage mais aussi pour son efficacité dans le rendu grâce a la DOM virtuelle. Ayant la plus grande part de marché, React est très intéressant à apprendre et très efficace pour les projets de l'ampleur du notre.
 
 | Technologie   | Vue JS                                                                                                                                                                                                         | Angular                                                                                                                                                                                  | React                                                                                                                                                                            |
 |---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Avantages     | - Très léger donc bonnes performances, grâce notamment à la DOM virtuelle.    - Communauté petite mais très active - Gain en popularité.   - Efficace pour des projets de plus petite ampleur.    - User friendly, ne requiert pas la connaissance du typescript. Apprentissage rapide.   | - Développée par Google.    - Basée sur typescript donc propre.  -	Grande communauté.  -	Synchronisation des données automatique dans l’architecture.   -	Package très complet, contient tous les outils nécessaire au développement d’applications. |   -  Développée par Facebook.   -	Virtual DOM, chaque changement passe d’abord par la DOM virtuelle et ne change pas la vraie DOM, donc léger et performant dans le rendu.   -	Très populaire donc bonne documentation et très grande communauté, pratique en cas de questions/doutes.   -  Apprentissage rapide, user friendly.   - La plus grande part de marché donc très intéressant de savoir l’utiliser.   -	Fonctionne bien avec d’autres librairies et donc offre un large choix d’outils à utiliser en parallèle. |
-| Inconvenients   | -	Relativement récent donc documentation un petit peu légère. -	La communauté est plus petite et donc il est moins simple de trouver des infos ou de l’aide.  - Étant assez récente et légère, Vue est moins adaptée pour des projets de plus grande complexité.| -	Performances moindres car Utilisation de la Dom réelle et non virtuelle. Cela rend plus compliqué le debuggage.  - Très lourd et donc pas adapté pour des applications légères.  - Apprentissage plus difficile à cause notamment du TypeScript, plus chronophage que les autres.| -	Offre moins de fonctionnalités qu’Angular et a donc besoin de support d’autres librairies. |
+| Inconvénients   | -	Relativement récent donc documentation un petit peu légère. -	La communauté est plus petite et donc il est moins simple de trouver des infos ou de l’aide.  - Étant assez récente et légère, Vue est moins adaptée pour des projets de plus grande complexité.| -	Performances moindres car Utilisation de la Dom réelle et non virtuelle. Cela rend plus compliqué le debuggage.  - Très lourd et donc pas adapté pour des applications légères.  - Apprentissage plus difficile à cause notamment du TypeScript, plus chronophage que les autres.| -	Offre moins de fonctionnalités qu’Angular et a donc besoin de support d’autres librairies. |
 
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
@@ -108,6 +109,9 @@ Dev-Web-2022/
 │  │  ├─ Components/
 │  │  │  ├─ component1.js
 │  │  │  ├─ component2.js
+│  │  ├─  Styles/
+│  │  │  ├─ component1.css
+│  │  │  ├─ component2.css
 │  │  ├─ App.css
 │  │  ├─ App.js
 │  │  ├─ index.css
