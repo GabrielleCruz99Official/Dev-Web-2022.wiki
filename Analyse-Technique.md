@@ -12,6 +12,8 @@ Le backend est le côté serveur du site web. Il n'est pas accessible aux utilis
 
 **Node.js**
 
+Node.js est un framework open source à côté serveur mise en place au Javascript Engine de Google Chrome. Développé par Ryan Dahl en 2009, il a été créé pour la développement rapide et évolutif des applications web. Il utilise une architecture I/O orienté aux événements, adapté pour les applications web à forte intensité des données. Écrit en Javascript, il peut être lancé sur Windows, Mac OS X, et Linux, et il a une bibliothéque extensive des modules qui simplifie le développement. 
+
 1. Justification du choix 
 
 Pour notre backend, il y a quelques technologies qui seront agréable pour notre projet. Entre ces technologies, nous avons decidé d'implémenter Node.js. Django est facile à apprendre, mais il n'est pas adapté pour la création d'un API, qui est essentiel pour ce projet. Ruby on Rails est fondé sur une autre langue (Ruby), donc il nécessite une periode d'apprentissage, et il n'a pas assez de documentation. Aussi, il est lente et n'est pas trés évolutif. Laravel est une technologie open-sources qui porte du support et documentation extensive. Cependant, il faut une certaine maîtrise sue l'utilisation de PHP afin d'implementer la technologie. Pour ces tels raisons, nous avons choisi Node.js. 
