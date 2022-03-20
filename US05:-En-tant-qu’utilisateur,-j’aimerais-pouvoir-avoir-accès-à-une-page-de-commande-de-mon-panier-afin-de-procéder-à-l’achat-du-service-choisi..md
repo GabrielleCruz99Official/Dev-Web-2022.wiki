@@ -43,7 +43,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+La page de commande ne sera accessible qu’en présence des articles dans le panier d’utilisateur. Quand un article est mis dans le panier, nous pouvons accéder la page lors d’un clic sur le bouton `checkout` dans le panier.
 
 ## Maquettes
 
