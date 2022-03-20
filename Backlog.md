@@ -26,7 +26,7 @@
 12. En tant qu’utilisateur, j’aimerais avoir accès à une page contact reprenant les informations du vendeur telles qu’une adresse mail, un numéro de téléphone, une adresse physique, etc, afin de pouvoir contacter le vendeur en cas de soucis ou en cas de besoin. [[More]]()
 13. En tant qu’utilisateur, j’aimerais avoir accès à une page « FAQ » avec des questions fréquemment posées afin d'avoir des réponses à des questions éventuelles que je pourrais me poser à propos des produits, des livraisons ou d’autres questions souvent posées par les clients/utilisateurs. [[More]]()
 14. En tant qu’administrateur, j’aimerais avoir accès à une liste des utilisateurs afin de visualiser les profils de ces derniers. [[More]]()
-15. En tant qu’administrateur, j’aimerais avoir accès a une page reprenant toutes les commandes des clients/utilisateurs afin de procéder à la préparation des commandes. [[More]]()
+15. En tant qu’administrateur, j’aimerais avoir accès a une page reprenant toutes les commandes des clients/utilisateurs afin de procéder à la préparation des commandes.**(US perso: Loïc)** [[More]]()
 16. En tant qu’administrateur, j’aimerais avoir accès à un boutin de modification de la page d’accueil afin de modifier la description du site de vente et du concept en cours de route. [[More]]()
 17. En tant qu’administrateur, j’aimerais avoir accès à un bouton de modification des descriptions individuelles des produits/services proposés afin de garder mon site à jours. [[More]]()
 18. En tant qu’administrateur, j’aimerais avoir accès à un bouton de modification de mes informations de contact afin de garder toujours des infirmations à jour avec lesquelles les clients pourront me joindre. [[More]]()
