@@ -28,6 +28,8 @@ La US est couverte par plusieurs tests unitaires, et tous les tests passent
    - Le code de la US est déployé sur la branche production
    - La documentation de la US est réalisée
 
+( n'a pas encore été défini en equipe) 
+
 # Apparence / Layout:
 
 ### Emplacement:
