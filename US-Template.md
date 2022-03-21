@@ -1,25 +1,22 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
+## US 15: En tant qu’administrateur, j’aimerais avoir accès a une page reprenant toutes les commandes des clients/utilisateurs afin de procéder à la préparation des commandes.
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Us perso
+Auteur : Loïc Pouplier
+
+Tout d'abord cette user story n'est utilisée que par l'utilisateur commerçant (le propriétaire du site). Cette page est d'abord divisée en deux catégories, les commandes traitées et non traitées. Elle se présente sous la forme d'un tableau contenant les numéros de commandes, le contenu de la commande, les informations du client ayant fait la commande, le montant versé par le client et enfin un petit bouton permettant de changer l'état d'une commande de "non traitée" à "traitée".
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+- L'administrateur (commerçant) a directement accès au tableau reprenant les dernières commandes passées. 
+- Les commandes changent bien d'état après une pression sur le bouton "traitée".
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
-
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+- L'administrateur (commerçant) a directement accès au tableau reprenant les dernières commandes passées. 
+- Les commandes changent bien d'état après une pression sur le bouton "traitée".
 
 ## Validations génériques
 
@@ -39,17 +36,17 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Une fois connecté en tant qu'administrateur du site j'ai accès à la page de commandes depuis la page d'accueil via un menu déroulant.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+![](https://cdn.discordapp.com/attachments/850465165661044787/955264618664693790/us2.png)
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+le Backend et la DB doivent etre en place ainsi que le frontend. Les pages de connexion, de commandes, de paiement doivent tourner afin que des commandes puissent être effectuées et ainsi atterrir sur cette page-ci
 
 ## Utilisation de l'API
 
@@ -57,17 +54,18 @@ Par ex :
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+React
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Utilisation de la DB en lecture pour afficher les données des commandes et en écriture pour pouvoir changer l'état traité ou non traité de la commande.
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+-créer le frontend de la page avec un tableau.
+- aller chercher les données dans la DB via le backend
 
 + Estimation du temps de réalisation
+
+environ 2h30
 
