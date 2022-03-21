@@ -6,7 +6,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 --- | ------------- | ---------- | -------------- 
 Gabrielle Cruz | GabrielleCruz99Official | [US 05](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US05:-En-tant-qu%E2%80%99utilisateur,-j%E2%80%99aimerais-pouvoir-avoir-acc%C3%A8s-%C3%A0-une-page-de-commande-de-mon-panier-afin-de-proc%C3%A9der-%C3%A0-l%E2%80%99achat-du-service-choisi.) | [Lien US] 
 Matthew Everard | ematthewephec | [US 06]() | [Lien US] 
-Loic Pouplier | loicpouplier | [Lien US] | [Lien US] 
+Loic Pouplier | loicpouplier | [US 15](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US-Template) | [Lien US] 
 Gregoire Antoine | GregoireAntoine | [US 03](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US-03) | [Lien US] 
 
 
