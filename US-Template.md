@@ -1,4 +1,4 @@
-## US 15: En tant qu’administrateur, j’aimerais avoir accès a une page reprenant toutes les commandes des clients/utilisateurs afin de procéder à la préparation des commandes.
+## US 15: En tant qu’administrateur, j’aimerais avoir accès a une page reprenant toutes les commandes des clients/utilisateurs afin de pouvoir procéder à la préparation des commandes.
 
 # Description, intérêt et objectif
 
