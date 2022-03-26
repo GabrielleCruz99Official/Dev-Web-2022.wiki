@@ -1,6 +1,7 @@
 
 
 # Description, intérêt et objectif
+
 Us perso Auteur : everard matthew
 
 Cette Us concerne la fonction paiement du site web, elle sera utilisé par chaque
@@ -35,6 +36,9 @@ La US est couverte par plusieurs tests unitaires, et tous les tests passent
 ### Emplacement:
 elle s'affiche après une confirmation de commande.
 
+
+### Maquette:
+![exemple paiement ](https://raw.githubusercontent.com/GabrielleCruz99Official/Dev-Web-2022/main/maquette%20paiement.png)
 maquette dispo dans le main.
 
 
