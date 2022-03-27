@@ -1,18 +1,17 @@
 # Architecture 
 
-![architecture](https://user-images.githubusercontent.com/47248597/159041221-a29fc394-9d25-4c0f-b747-73aac5dbaf2f.png)
+![architecture](https://cdn.discordapp.com/attachments/954412021162598410/957634790184595507/unknown.png)
 
 Notre architecture consiste de deux choses : un backend et un frontend. 
 
 Le frontend est le côté client du site web. Il est le vitrine du site web dans lequel l'utilisateur peut interagir aux éléments du site. Le frontend est composé de HTML, CSS, et Javascript, et son but est de prendre l'info des utilisateurs. Lorsqu'il reçoit des données de l'utilisateur, il envoi ces données sur la forme des requêtes au backend.
 
-Le backend est le côté serveur du site web. Il n'est pas accessible aux utilisateurs car il héberge et gére les informations qu'il reçoit. Il gére les requêtes HTTP appelées par l'user - qui demandent de recuperer des données spécifiques au système fichier (HTML, CSS, ou des images) ou la base des données. Ces requêtes peuvent être authorisées ou pas, et le backend envoiera une réponse au frontend, qui l'affiche à l'utilisateur.
+Le backend est le côté serveur du site web. Il n'est pas accessible aux utilisateurs car il héberge et gère les informations qu'il reçoit. La partie API gère les requêtes HTTP appelées par l'user - qui demandent de récuperer des données spécifiques au système fichier (HTML, CSS, ou des images) ou la base des données. Ces requêtes peuvent être autorisées ou pas, et le backend envoiera une réponse au frontend, qui l'affiche à l'utilisateur.
 
 # Backend
 
 **Node.js**
-
-Node.js est un framework open source à côté serveur mise en place au Javascript Engine de Google Chrome. Développé par Ryan Dahl en 2009, il a été créé pour la développement rapide et évolutif des applications web. Il utilise une architecture I/O orienté aux événements, adapté pour les applications web à forte intensité des données. Écrit en Javascript, il peut être lancé sur Windows, Mac OS X, et Linux, et il a une bibliothéque extensive des modules qui simplifie le développement. 
+Node.js est un server-side framework mise en place au Javascript Engine de Google Chrome. Développé par Ryan Dahl en 2009, il a été créé pour le développement rapide et évolutif des applications web. Il utilise une architecture I/O orienté aux événements, adapté pour les applications web qui consomment beaucoup de données. Écrit en Javascript, il peut être lancé sur Windows, Mac OS X, et Linux, et il a une bibliothèque extensive des modules qui simplifie le développement.
 
 1. Justification du choix 
 
