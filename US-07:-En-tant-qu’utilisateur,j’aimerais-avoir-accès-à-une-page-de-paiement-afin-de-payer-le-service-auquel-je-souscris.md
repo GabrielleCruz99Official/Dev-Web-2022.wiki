@@ -79,6 +79,9 @@ Le paiement sera géré par du JS (en backend). Mais une Api est disponible en b
 ![exemple paiement ](https://raw.githubusercontent.com/GabrielleCruz99Official/Dev-Web-2022/main/maquette%20paiement.png)<br>
 maquette disponible dans le main.
 
+## Temps Estimé:
+6H
+
 
 
 
