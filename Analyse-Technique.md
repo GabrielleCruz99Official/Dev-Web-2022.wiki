@@ -78,11 +78,16 @@ Pour notre base de données, nous avons comparé quatres logiciels populaires au
 | Inconvenients | - moteur assez nouveau, pas de garantie pour les améliorations - besoin d'abonnement pour plus de support techniques - ne pas totalement compatible avec SQL                                                    | - incompatible avec SQL - pas de gestion de cache - non adapté pour le transaction des données                                                                                           | - non adapté pour les modèles plus complex - susceptible à la corruption des données - manque d'outils fiables pour le debugging - beaucoup de restraints à cause d'entreprise Oracle | - documentation extensive seulement en anglais - basse performance pour lire les données - pas disponible au tous les hôtes par défaut - difficile à implémenter                                                |
 
 2. Diagrammes
+![Schéma EA de la DB](https://user-images.githubusercontent.com/47248597/160298599-aa6fc3de-b548-4eda-9d37-61b13b61cb80.png)
+![Schéma Relationnel de la DB](https://cdn.discordapp.com/attachments/954411494693560410/957637502330613780/unknown.png)
 
-![Schémas EA / Relationnel de la DB](https://cdn.discordapp.com/attachments/954411494693560410/957637502330613780/unknown.png)
+Nous avons réfléchi et décidé d'implémenter cinq entités dans notre base de données.
 
-
-
+* `User` - contient les informations concernant les utilisateurs
+* `Address` - contient les informations concernant l'adresse d'un utilisateur
+* `Order` - contient les informations concernant la commande d'un utilisateur et les produits qu'ils ont achetés
+* `Subscription` - contient les informations concernant l'abonnement d'un utilisateur, son durée, et ses dates de début et fin
+* `Products` - contient les informations concernant les produits vendus dans le magasin du site web
 
 # Frontend 
 
