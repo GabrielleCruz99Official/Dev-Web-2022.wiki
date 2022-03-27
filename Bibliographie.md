@@ -48,6 +48,9 @@ Si document publié :
 * npm : body-parser. (2022, 16 février). Npm. Consulté le 18 mars 2022, à l’adresse https://www.npmjs.com/package/body-parser
 * What does body-parser do with express? (2016, 11 juillet). Stack Overflow. Consulté le 18 mars 2022, à l’adresse https://stackoverflow.com/questions/38306569/what-does-body-parser-do-with-express
 
+### Architecture Database
+* Saunders, N. (2021). Database Design of Online Shopping Cart. Morioh. Consulté le 27 mars 2022, à l’adresse https://morioh.com/p/ccfd9524da10
+
 # User Stories
 ## US05
 * Marabella, J. (2020, 18 novembre). Checkout Pages vs. The Shopping Cart. Spiffy. Consulté le 19 mars 2022, à l’adresse https://spiffy.co/checkout-pages-vs-the-shopping-cart/
