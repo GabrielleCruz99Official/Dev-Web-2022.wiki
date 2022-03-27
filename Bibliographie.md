@@ -12,6 +12,7 @@ Si document publié :
 
 ## Architecture Application Web
 1. G. (2019, 25 novembre). How Web Apps Work - Web Application Architecture Simplified | Reinvently. Reinvently | Mobile App Design and Development. Consulté le 15 mars 2022, à l’adresse https://reinvently.com/blog/fundamentals-web-application-architecture/
+2. Martinez, G. (2020, 23 novembre). How to create your own little Restful Web API without getting get lost in the process — Part 2. Medium. Consulté le 27 mars 2022, à l’adresse https://gabrymartinez.medium.com/how-to-create-your-own-little-restful-web-api-and-not-get-lost-in-the-process-part-2-473400256ce0
 
 ## Backend
 
