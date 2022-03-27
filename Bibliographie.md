@@ -50,6 +50,7 @@ Si document publié :
 
 ### Architecture Database
 * Saunders, N. (2021). Database Design of Online Shopping Cart. Morioh. Consulté le 27 mars 2022, à l’adresse https://morioh.com/p/ccfd9524da10
+* Entity Relationship Diagram (ERD) - What is an ER Diagram? (s. d.). SmartDraw. Consulté le 27 mars 2022, à l’adresse https://www.smartdraw.com/entity-relationship-diagram/
 
 # User Stories
 ## US05
