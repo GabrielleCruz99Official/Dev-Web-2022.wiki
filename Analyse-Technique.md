@@ -11,6 +11,7 @@ Le backend est le côté serveur du site web. Il n'est pas accessible aux utilis
 # Backend
 
 **Node.js**
+
 Node.js est un server-side framework mise en place au Javascript Engine de Google Chrome. Développé par Ryan Dahl en 2009, il a été créé pour le développement rapide et évolutif des applications web. Il utilise une architecture I/O orienté aux événements, adapté pour les applications web qui consomment beaucoup de données. Écrit en Javascript, il peut être lancé sur Windows, Mac OS X, et Linux, et il a une bibliothèque extensive des modules qui simplifie le développement.
 
 1. Justification du choix 
