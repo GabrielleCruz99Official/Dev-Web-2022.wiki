@@ -15,6 +15,7 @@ le design la page est simpliste et ressemble à une facturation classique dans l
 
 Une page de proposition de paiement s'affiche avec un bouton payer.
 La page de confirmation s'affiche avec les infos récapitulatifs.
+Le paiement est bien effectué.
 
  
 Validations fonctionnelles spécifiques à l’US:
@@ -31,7 +32,13 @@ le commerçant aura accès via une plateforme externe aux paiements
 # Apparence / Layout:
 
 ### Emplacement:
-elle s'affiche après une confirmation de commande.
+La page s'affiche après une confirmation de commande sur une nouvelle page HTML.
+Cette page est externe.
+
+## Contraintes:
+Le client aimerait une plateforme de paiement externe de type Paypal ou Stripe.
+La maquette ci-dessous illustre Stripe.
+Le client à une légère préférence sur Stripe  
 
 
 ### Maquette:
