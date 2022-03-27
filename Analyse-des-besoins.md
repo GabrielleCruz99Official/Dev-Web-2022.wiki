@@ -11,20 +11,20 @@ Pour Le casque Nasal est fourni lors de l’achat de la première box
 
 ### 2. Présentation du client et de son domaine d'activité
 
-Notre client est le Projet Sensoria. Représenté par Ryan Everard, étudiant de Bac 1 Marketing à L’Ephec.
+Notre client est le Projet Sensoria. Représenté par Ryan Everard, étudiant de Bac 1 Marketing à L’Ephec. 
 
 ### 3. Description du besoin
 
-Le client voudrait un site web pour faire la promotion du projet et vendre Sensoria. 
-Ainsi que pour avoir un visuel des commandes en cours. Le client doit pouvoir trouver sur le site web des information décrivant le projet et savoir quand se termine la commande de la box du mois
+Sensoria voudrait un site web pour faire la promotion du projet et vendre les box Sensoria. 
+Sensoria aimerait également un visuel des commandes en cours. Le client potentiel doit pouvoir trouver sur le site web des informations décrivant le projet et savoir quand se termine la commande de la box du mois. Le client potentiel doit savoir commander rapidement une box Sensoria en choisissant ses options.
 
 ### 4. Objectif / valeur ajoutée du projet pour le client
 
-Le site web fera à la fois d'un site vitrine et d'un site de vente pour le produit Sensoria. L’objectif à termes est que ce site permette de renseigner un client potentiel qui aimerais avoir des informations sur une éventuelle commande.
+Le site web fera à la fois d'un site vitrine et d'un site de vente pour le produit Sensoria. L’objectif à termes est que ce site permette de renseigner un client potentiel qui aimerais avoir des informations sur une éventuelle commande. Le projet du client Sensoria est d'être présent sous différents types de réseaux et chaque réseau possède un lien vers le site web que nous allons créer afin que le client potentiel puissent avoir plus amples informations et passer une commande.
 
 ### 5. Contraintes
 
-Le client a émis pour contrainte de prendre le vps ainsi que l’adresse mail chez un fournisseur bien spécifique afin de pouvoir gérer depuis son espace client. Utiliser un maximum de License GNU/GLP afin d’éviter de payer des licences.
+Le client a émis pour contrainte de prendre le vps ainsi que l’adresse mail chez un fournisseur bien spécifique afin de pouvoir gérer depuis son espace client. Utiliser un maximum de licences GNU/GLP afin d’éviter de payer des licences. Le client voudrais une plateforme de paiement de type Stripe, Paypal. 
 
 # Contacts avec le client
 
