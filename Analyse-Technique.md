@@ -79,8 +79,9 @@ Pour notre base de données, nous avons comparé quatres logiciels populaires au
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
+![Schémas EA / Relationnel de la DB](https://cdn.discordapp.com/attachments/954411494693560410/957637502330613780/unknown.png)
+
+
 
 
 # Frontend 
