@@ -51,3 +51,13 @@ Nous utilisons encore quelques outils afin de nous aides dans ce projet:
 * Clockify - un gestionnaire de temps pour monitorer les progrès de chaque membre de groupe
 * Teams - pour avoir une autre mode de communication (en plus que Discord)
 * Canva - Permet de faire des illustrations (logo, maquettes,....)
+
+## Mise à jour: 
+Pour l'organisation nous avons comme un accord prévu de travailler sur une branche par user stories ou tache technique dès que la tâche est finie nous faisons un merge request pour corriger et résoudre les conflits dès que les changements ont été acceptés. 
+
+Nous effectuons le merge. 
+Et ensuite nous créons si besoins une branche pour une nouvelle tâche.
+Pour les commit et push nous utilisons git en terminal ou via GitHub desktop.
+GitHub Project. Nous ne maitrisons pas encore cet outil et nous fessons l’erreur de le mettre de côté. Pour le moment chaque personne qui s’occupe d’une tache préviens sur le serveur discord. Cela oblige l’équipe à communiquer surtout qu’une partie de l’équipe n’est pas forcément toujours présente. Nous devons communiquer quand nous travaillons ainsi en cas de problèmes l’idéale est qu’il y a au moins une personne qui peut rapidement rejoindre un Channel vocal afin de faire du pair programming et l’aider, pour ne pas perdre de temps inutilement. Nous avons prévu un call afin d’intégrer GitHub Project dans notre façon de travailler. Cela fait 3 semaines qu’il n’a plus été mis à jour.
+ 
+
