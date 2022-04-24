@@ -20,7 +20,7 @@
 
 ## Bilan [Gabrielle Cruz]
 
-[https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US05:-En-tant-qu%E2%80%99utilisateur,-j%E2%80%99aimerais-pouvoir-avoir-acc%C3%A8s-%C3%A0-une-page-de-commande-de-mon-panier-afin-de-proc%C3%A9der-%C3%A0-l%E2%80%99achat-du-service-choisi.]
+[US 05](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US05:-En-tant-qu%E2%80%99utilisateur,-j%E2%80%99aimerais-pouvoir-avoir-acc%C3%A8s-%C3%A0-une-page-de-commande-de-mon-panier-afin-de-proc%C3%A9der-%C3%A0-l%E2%80%99achat-du-service-choisi.)
 
 Simply put, this User Story has progressed slowly due to the massive delay we have in other parts of the project. I have set up the page itself, and it is linked to other parts of our website using React Router. I am currently working on making it appear similar to the mock-ups I created back then. However, this page is not yet dynamic since the backend has not been fully implemented.
 
