@@ -7,7 +7,7 @@ Le camelCase est une méthode de codage et d’écriture dans laquelle on utilis
 
 Un exemple Simple de CamelCase en JS est une variable qui se nomme Cours d’anglais. On va la renommer en CoursAnglais. (Dans ce cas particulier on fait tomber le déterminant.) et dans le cas du HTML l’espace est remplacé par un tiret (-) par exemple : premier identifiant sera premier-identifiant.
 
-Au Niveau de la documentation pour qu’un code soit considéré comme validé il faut que chaque fonction comporte au moins une documentation qui reprends une explication param d’entrée et paramètre de sortie 
+Au Niveau de la documentation pour qu’un code soit considéré comme validé il faut que chaque fonction comporte au moins une documentation qui reprends une explication paramètre d’entrée et paramètre de sortie 
 Par exemple 
 ```
 /*JS DOC : la fonction est une fonction qui multiplie le paramètre a par le paramètre B et affiche le résultat en console puis le renvoi 
