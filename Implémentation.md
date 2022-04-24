@@ -2,7 +2,6 @@
 
 [Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
 
-
 Au niveau des conventions de codage, pour le JS nous avons mis en place le CamelCase Upper. 
 Le camelCase est une méthode de codage et d’écriture dans laquelle on utilise une initiale en majuscule pour les mots devant avoir un espace. Il a une certaine utilité et dans du JS il permet de mieux référencer une page auprès des moteurs de recherche comme google bing Yahoo, …  Cette technique est utilisée par Les SEO pour mieux référencer une page web naturellement c’est-à-dire sans payer le moteur de recherche.
 
@@ -10,6 +9,7 @@ Un exemple Simple de CamelCase en JS est une variable qui se nomme Cours d’ang
 
 Au Niveau de la documentation pour qu’un code soit considéré comme validé il faut que chaque fonction comporte au moins une documentation qui reprends une explication param d’entrée et paramètre de sortie 
 Par exemple 
+```
 /*JS DOC : la fonction est une fonction qui multiplie le paramètre a par le paramètre B et affiche le résultat en console puis le renvoi 
 Input : 
 {param} le premier nombre de la multiplication. 
@@ -18,6 +18,7 @@ Output
 @return le résultat de la multiplication
 
 */
+```
 Pour les review : ils doivent être fait le plus souvent possible et au minimum avant un merge ou que quelqu’un d’autre se retrouve sur la branche. Par exemple Gabriel et moi travaillons sur une même branche on va faire des review. Pour le moment cette fonctionnalité n’est pas encore automatiquement implémentée.
 
 
