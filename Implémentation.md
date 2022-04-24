@@ -27,5 +27,7 @@ Simply put, this User Story has progressed slowly due to the massive delay we ha
 If I were to progress more into my personal User Story, I would need something of a miracle to ease my responsibilities from other parts of the project. It's because I feel like I need to do everything that should and must be completed, and I feel overwhelmed. I'm not sure how to progress through this project properly. Even though creating the frontend side of the page isn't difficult (given my growing experience in the internship), it's difficult to manage this at the same time as the more important tasks, such as completing the backend and linking the database.
 
 ## Bilan [Matthew Everard]
+Dans le cadre de mon US perso : 
+J’ai avancé dans la création d’une branche mais pas encore mis en place un système de contrôle avec des review. Pour le moment aucun merge n’a été créé. La page de paiement front end ainsi que son Js est celle de reprise dans une des nombreuses documentations de stripe. Pour le back end j’ai rajouté les fonctions de stripe pour communiquer mais pas encore mis en place les routes. Je dois encore effectuer plus de recherche pour comprendre comment fonctionne cette plateforme avec notre backend car j’ai trouvé beaucoup de tuto mais soit en PHP ou avec Wordpress. Et le peu de tuto en Node m’ont permis d’avancer mais je n’ai pas compris le fonctionnement du processus. Lors d’un paiement. Le compte sur le site Stripe est déjà créer et nous avons déjà les clés privé et public. Pour avancer je dois encore créer un front end personnaliser à sensoria. 
 
 ... 
