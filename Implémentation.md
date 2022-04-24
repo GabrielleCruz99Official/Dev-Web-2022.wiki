@@ -26,6 +26,6 @@ Simply put, this User Story has progressed slowly due to the massive delay we ha
 
 If I were to progress more into my personal User Story, I would need something of a miracle to ease my responsibilities from other parts of the project. It's because I feel like I need to do everything that should and must be completed, and I feel overwhelmed. I'm not sure how to progress through this project properly. Even though creating the frontend side of the page isn't difficult (given my growing experience in the internship), it's difficult to manage this at the same time as the more important tasks, such as completing the backend and linking the database.
 
-## Bilan [nom étud. 2]
+## Bilan [Matthew Everard]
 
 ... 
