@@ -2,6 +2,22 @@
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
+###Introduction et explication: 
+A quoi sert un test unitaire il sert tout d’abord à tester son code, car il va tester séparément chaque unité.
+Cela va de détecter les erreurs locales et c’est pour cela qu’il est important que chaque unité soit testée. Afin de d’avoir un test complet et efficace.
+Pour réaliser les différents tests sur ces unités, on y définit des valeurs d'entrée et de sortie du test et si les valeurs prévues ne sont pas les mêmes que celles qu'on reçoit l'erreur est détectée.
+
+Pour les test Frontend JS et backend JS nous allons utiliser Jest qui nous permet de tester React et de créer des Mocks (cela va émuler des entrées de données) ou tout autre type d’objet comme un array,…. Attention les test unitaires peuvent laisser des erreurs.
+
+Pour lutter à ceci nous allons implémenter un test d’intégration. Cela va permettre de détecté des erreur non reprise par les test unitaires. Ce type de test permet de vérifier la fonctionnalité du projet, ses performances ainsi que sa fiabilité. Dans notre cas nous allons utiliser Postman qui est reconnu pour les API. Car il peut afficher via une interface graphique les différents éléments de la requêtes.
+
+
+Pour finir sur les test Il nous faut implémenter des test end2end pour tester l’ensemble du projet du début à la fin. Il va vérifier que l’expérience utilisateurs se déroule sans problème.
+Pour se faire on va simuler des scenario utilisateur qui utilise le projet de différentes façon.
+
+Dans notre cas nous allons utilisé Cypress.
+
+
 ## Tests unitaires : Bilan
 
 [A indiquer : 
