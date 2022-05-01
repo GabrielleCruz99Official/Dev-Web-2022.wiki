@@ -2,7 +2,7 @@
 
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
-###Introduction et explication: 
+### Introduction et explication: 
 A quoi sert un test unitaire il sert tout d’abord à tester son code, car il va tester séparément chaque unité.
 Cela va de détecter les erreurs locales et c’est pour cela qu’il est important que chaque unité soit testée. Afin de d’avoir un test complet et efficace.
 Pour réaliser les différents tests sur ces unités, on y définit des valeurs d'entrée et de sortie du test et si les valeurs prévues ne sont pas les mêmes que celles qu'on reçoit l'erreur est détectée.
