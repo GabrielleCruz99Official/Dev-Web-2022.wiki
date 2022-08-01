@@ -14,7 +14,7 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. En tant qu’utilisateur, j’aimerais avoir accès a la page d’accueil du site afin de visualiser quels sont les types de services proposés, voir le thème des boxs ainsi qu’une description détaillée du concept. **(Auteur: Loic)** [[More]](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US1:-En-tant-qu%E2%80%99utilisateur-j%E2%80%99aimerais-avoir-acc%C3%A8s-a-la-page-d%E2%80%99accueil-du-site-afin-de-visualiser-quels-sont-les-types-de-services-propos%C3%A9s,-voir-le-th%C3%A8me-des-boxs-ainsi-qu%E2%80%99une-description-d%C3%A9taill%C3%A9e-du-concept.)
+1. En tant qu’utilisateur, client, ou membre, j’aimerais avoir accès à la page d’accueil du site pour voir un aperçu de l'entreprise et les services qu'il offre. [[More]](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/US1:-En-tant-qu%E2%80%99utilisateur-j%E2%80%99aimerais-avoir-acc%C3%A8s-a-la-page-d%E2%80%99accueil-du-site-afin-de-visualiser-quels-sont-les-types-de-services-propos%C3%A9s,-voir-le-th%C3%A8me-des-boxs-ainsi-qu%E2%80%99une-description-d%C3%A9taill%C3%A9e-du-concept.)
 
 ---
 
