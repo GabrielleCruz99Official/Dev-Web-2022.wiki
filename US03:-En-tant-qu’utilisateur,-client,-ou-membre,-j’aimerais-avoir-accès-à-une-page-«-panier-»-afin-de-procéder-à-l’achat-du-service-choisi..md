@@ -56,7 +56,7 @@ La page de commande ne sera accessible qu’en présence des articles dans le pa
 ## Librairies
 
 Les librairies utilisées sont les suivantes:
-- [] Bootstrap - pour faire le CSS
+* [] Bootstrap - pour faire le CSS
 
 ## Impact sur la DB
 
