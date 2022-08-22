@@ -61,7 +61,7 @@ Dev-Web-2022/
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
-[Lien vers la liste des endpoints documentés](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/Documentation-de-l'API)
+[Lien vers la liste des endpoints documentés](https://app.swaggerhub.com/apis-docs/GabrielleCruz99Official/SensoriaDev3/1.0.0)
 
 # Base de données : [Technologie choisie]
 
