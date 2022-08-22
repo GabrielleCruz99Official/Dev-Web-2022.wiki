@@ -28,7 +28,7 @@ Il y a une condition essentielle pour avoir accéder la page du panier: si c'est
 
 ## Emplacement
 
-La page de commande ne sera accessible qu’en présence des articles dans le panier d’utilisateur. Quand un article est mis dans le panier, nous pouvons accéder la page lors d’un clic sur le bouton `checkout` dans le panier.
+La page de panier est accessible même en absence des articles dans le panier d’utilisateur. Quand un article est mis dans le panier, nous sommes rédirigés vers la page du panier aprés la confirmation du prise de cet article.
 
 ## Maquettes
 
@@ -36,10 +36,6 @@ La page de commande ne sera accessible qu’en présence des articles dans le pa
 
 ![Maquette de page avec client ou membre](https://cdn.discordapp.com/attachments/950075756644532234/957705372301398066/mockup.png)
 
-## Screenshots
-
-### Screenshot de la page avec les fonctionnalités
-![SS de page avec l'adresse du client ou membre](https://cdn.discordapp.com/attachments/913185675073970249/1011221678057070632/unknown.png)
 # Dépendances techniques
 
 ## Prérequis
@@ -64,7 +60,9 @@ Les librairies utilisées sont les suivantes:
 
 ## Impact sur la DB
 
-Cette User Story aura un impact sur le tableau `Order` de la base des données, car la commande est liée à l'utilisateur. 
+Cette User Story aura un impact sur ces tableaux:
+* écrire dans la table `Order` de la base des données, car la panier devient une commande et il est sauvegardé au database.
+* lire la table `Address` de la base des données pour récuperer l'adresse d'utilisateur, 
 
 # Découpage en tâches
 
