@@ -34,4 +34,4 @@
    - [Bilans individuels](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/Bilan-du-projet#bilans-individuels)
 9. [Bibliographie](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/Bibliographie) 
 
-10. [PROBLEME VPS](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/Bibliographie)
+10. [PROBLEME VPS](https://github.com/GabrielleCruz99Official/Dev-Web-2022/wiki/Problème-mise-en-production-vps)
