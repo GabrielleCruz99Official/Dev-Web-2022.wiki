@@ -34,8 +34,12 @@ La page de commande ne sera accessible qu’en présence des articles dans le pa
 
 ### Maquette de base de la page avec un panier rempli
 
-![Maquette de page avec un user enregistré](https://cdn.discordapp.com/attachments/950075756644532234/957705372301398066/mockup.png)
+![Maquette de page avec client ou membre](https://cdn.discordapp.com/attachments/950075756644532234/957705372301398066/mockup.png)
 
+## Screenshots
+
+### Screenshot de la page avec les fonctionnalités
+![SS de page avec l'adresse du client ou membre](https://cdn.discordapp.com/attachments/913185675073970249/1011221678057070632/unknown.png)
 # Dépendances techniques
 
 ## Prérequis
